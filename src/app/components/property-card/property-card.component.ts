@@ -10,4 +10,15 @@ import { Room } from '../../models/room';
 export class PropertyCardComponent {
   @Input({required:true}) room!:Room
 
+
+  onFavorite(roomId?:string){
+    if(roomId){
+      console.log("clicked room id :"+roomId);
+      alert("clicked room id :"+roomId);
+    }else{
+      console.warn("this undefined!");
+    }
+
+  }
+
 }
