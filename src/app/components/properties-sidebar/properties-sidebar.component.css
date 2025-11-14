@@ -1,0 +1,11 @@
+.filter-widget .form-select:disabled,
+.filter-widget .form-select[disabled]{
+    background-color: azure;
+    opacity: 0.5;
+    cursor:not-allowed;
+}
+
+.filter-widget .form-select:not(:disabled){
+    background-color: rgb(234, 204, 204);
+    opacity: 0.80;
+}

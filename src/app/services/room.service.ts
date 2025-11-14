@@ -21,7 +21,7 @@ private base=`${environment.apiUrl}`;
   list(param?:RoomListParams):Observable<Page<Room>>{
 
 
-    return this.http.get<Page<Room>>(this.base+"/search/pagination",{params:buildParams(param)});
+    return this.http.get<Page<Room>>(this.base+"/search/pagination?size=10",{params:buildParams(param)});
 
   }
 }

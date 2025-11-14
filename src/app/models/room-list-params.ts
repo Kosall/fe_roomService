@@ -4,6 +4,12 @@ export interface RoomListParams {
     sort?:string,
     roomType?:string,
     propertyType?:string,
-    price?:number
+    price?:number,
+    priceMin?:number| null,
+    priceMax?:number| null,
+    provinceCode?: string | null;
+    districtCode?: string | null;
+    communeCode?: string | null;
+    villageCode?: string | null;
 
 }

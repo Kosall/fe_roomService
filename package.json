@@ -11,10 +11,12 @@
   },
   "private": true,
   "dependencies": {
+    "@angular/cdk": "^19.2.19",
     "@angular/common": "^19.2.0",
     "@angular/compiler": "^19.2.0",
     "@angular/core": "^19.2.0",
     "@angular/forms": "^19.2.0",
+    "@angular/material": "^19.2.19",
     "@angular/platform-browser": "^19.2.0",
     "@angular/platform-browser-dynamic": "^19.2.0",
     "@angular/platform-server": "^19.2.0",
@@ -29,6 +31,7 @@
     "@angular-devkit/build-angular": "^19.2.6",
     "@angular/cli": "^19.2.6",
     "@angular/compiler-cli": "^19.2.0",
+    "@angular/language-service": "^20.2.3",
     "@types/express": "^4.17.17",
     "@types/jasmine": "~5.1.0",
     "@types/node": "^18.18.0",
@@ -39,5 +42,30 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.7.2"
+  },
+ "color": {
+  "workbench.colorTheme": "Material Theme Darker",
+  "workbench.iconTheme": "material-icon-theme",
+  "editor.fontFamily": "Fira Code, Consolas, 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 15,
+  "editor.lineHeight": 1.6,
+  "editor.cursorSmoothCaretAnimation": true,
+  "editor.cursorBlinking": "expand",
+  "terminal.integrated.fontSize": 14,
+  "editor.tokenColorCustomizations": {
+    "comments": "#6A9955",
+    "keywords": "#C792EA",
+    "strings": "#ECC48D",
+    "numbers": "#F78C6C"
+  },"editor.semanticTokenColorCustomizations": {
+  "rules": {
+    "class.declaration": "#82AAFF",
+    "variable.readonly": "#FFCB6B",
+    "property.declaration": "#F07178",
+    "parameter": "#C792EA"
   }
+  }
+}
+
 }

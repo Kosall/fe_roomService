@@ -1,0 +1,62 @@
+{
+    "page": 0,
+    "size": 5,
+    "totalElements": 100001,
+    "totalPage": 20001,
+    "content": [
+        {
+            "id": "R001",
+            "name": "Cozy Studio Apartment",
+            "price": 250.0,
+            "floor": 2,
+            "roomSize": 35.0,
+            "location": {
+                "country": "Cambodia",
+                "city": "Phnom Penh",
+                "district": "Chamkarmon",
+                "street": "Street 123",
+                "fullAddress": "Street 123, Chamkarmon, Phnom Penh, Cambodia"
+            },
+            "hasFan": true,
+            "hasAirConditioner": true,
+            "hasParking": true,
+            "hasPrivateBathroom": true,
+            "hasBalcony": false,
+            "hasKitchen": true,
+            "hasFridge": true,
+            "hasWashingMachine": false,
+            "hasTV": true,
+            "hasWiFi": true,
+            "hasElevator": true,
+            "maxOccupants": 2,
+            "isPetFriendly": false,
+            "isSmokingAllowed": false,
+            "isSharedRoom": false,
+            "genderPreference": "NO_PREFERENCE",
+            "roomType": "STUDIO",
+            "propertyType": "APARTMENT",
+            "distanceToCenter": 3.5,
+            "nearbyLandmarks": [
+                "University",
+                "Mall",
+                "Bus Stop"
+            ],
+            "isUtilityIncluded": true,
+            "depositRequired": true,
+            "minStayMonths": 6,
+            "hasPhotos": true,
+            "photoCount": 5,
+            "hasVideoTour": false,
+            "verifiedListing": true,
+            "availableFrom": "2025-09-01T00:00:00",
+            "availableTo": "2026-09-01T00:00:00",
+            "createdAt": "2025-08-17T15:00:00",
+            "lastUpdated": "2025-08-17T15:00:00",
+            "extraAttributes": {
+                "furnished": true,
+                "securityDepositAmount": 100.0
+            }
+        }
+      
+    ]
+}
