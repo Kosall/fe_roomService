@@ -24,4 +24,8 @@ private base=`${environment.apiUrl}`;
     return this.http.get<Page<Room>>(this.base+"/search/pagination?size=10",{params:buildParams(param)});
 
   }
+
+   getById(id: string): Observable<Room> {
+    return this.http.get<Room>(`${this.base}/${id}`);
+  }
 }

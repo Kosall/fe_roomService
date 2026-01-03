@@ -7,20 +7,20 @@
           <div class="col-lg-8">
 
             <!-- Property Gallery -->
-           <app-properties-gallery></app-properties-gallery>
+           <app-properties-gallery [room] ="room()!"></app-properties-gallery>
             
             <!-- End Property Gallery -->
 
             <!-- Property Description -->
-            <app-properties-description></app-properties-description>
+            <app-properties-description  [room] ="room()!"></app-properties-description>
             <!-- End Property Description -->
 
             <!-- Amenities -->
-            <app-properties-amenities></app-properties-amenities>
+            <app-properties-amenities [room] ="room()!"></app-properties-amenities>
             <!-- End Amenities -->
 
             <!-- Map Section -->
-            <app-properties-map></app-properties-map>
+            <app-properties-map [room] ="room()!"></app-properties-map>
             <!-- End Map Section -->
 
           </div>
@@ -28,7 +28,7 @@
           <div class="col-lg-4">
 
             <!-- Property Overview -->
-            <app-properties-overview-sticky></app-properties-overview-sticky>
+            <app-properties-overview-sticky [room] ="room()!"></app-properties-overview-sticky>
             <!-- End Property Overview -->
 
           </div>
