@@ -10,10 +10,18 @@ export enum RoomType{
     STUDIO="STUDIO"
 }
 export enum PropertyType{
-    ARPARTMENT="ARPARTMENT",
+    APARTMENT=".APARTMENT",
     VILLA="VILLA",
     CONDO="CONDO",
     HOUSE="HOUSE",
-    SHARED_HOUSE="SHARED_HOUSE"
+    SHARED_HOUSE="SHARED_HOUSE",
+    TOWNHOUSE = 'TOWNHOUSE',
+    COMMERCIAL = 'COMMERCIAL'
+}
+export enum RoomStatus{
+    RENTED='RENTED',
+    AVAILABLE='AVAILABLE',
+    HIDDEN="HIDDEN"
+
 }
 
