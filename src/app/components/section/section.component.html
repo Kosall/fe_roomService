@@ -23,15 +23,37 @@
 
         <div class="col-lg-12">
 
-        <app-properties-header></app-properties-header>
+        <app-properties-header
+          [viewMode]="viewMode()"
+          [sort]="sort()"
+          [total]="facade.total()"
+          (viewModeChange)="onViewModeChange($event)"
+          (sortChange)="onSortChange($event)"></app-properties-header>
+
+         @if (facade.state() === 'loading') {
+          <div class="text-center py-5">Loading...</div>
+        } @else if (facade.state() === 'error') {
+          <div class="alert alert-danger mt-3">
+            {{ facade.errorMessage() || 'Failed to load properties' }}
+          </div>
+        } @else if (facade.rooms().length === 0) {
+          <div class="text-center py-5">No properties found</div>
+        } @else {
+          @if (viewMode() === 'grid') {
+            <app-properties-grid [rooms]="facade.rooms()"></app-properties-grid>
+          } @else {
+            <app-properties-list [rooms]="facade.rooms()"></app-properties-list>
+          }
+        }
 
 
 
-       <app-properties-grid [filter] = "filter()"></app-properties-grid>
-
-        <app-properties-list></app-properties-list>
-
-        <app-pagination></app-pagination>
+       
+          <app-pagination
+            [page]="facade.filter().page ?? 0"
+            [totalPages]="facade.totalPages()"
+            (pageChange)="facade.patchFilter({ page: $event })">
+            </app-pagination>
 
         </div>
 

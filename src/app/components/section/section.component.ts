@@ -8,6 +8,7 @@ import { RoomListParams } from '../../models/room-list-params';
 import { PropertyFilterBarComponent } from '../property-filter-bar/property-filter-bar.component';
 import { ViewMode, SortOption } from '../../models/sort-option';
 import { PropertyActiveFilterBarComponent } from '../property-active-filter-bar/property-active-filter-bar.component';
+import { PropertiesFacade } from '../../services/properties.facade';
 
 @Component({
   selector: 'app-section',
@@ -18,6 +19,8 @@ import { PropertyActiveFilterBarComponent } from '../property-active-filter-bar/
 export class SectionComponent {
  totalPages = signal<number>(0);
   total = signal<number | null>(null);
+  constructor(public readonly facade: PropertiesFacade) {}
+
 
   onPageInfo(info: { totalPages: number; totalElements: number }) {
     this.totalPages.set(info.totalPages);

@@ -1,3 +1,4 @@
+import { GenderPreference, PropertyType, RoomStatus, RoomType } from "./enumeration";
 
 export interface Room {
      // ---- Identifiers & Ownership ----
@@ -70,10 +71,10 @@ export interface Room {
 }
 
 // ---------------- Enums ----------------
-export type RoomType = 'SINGLE' | 'DOUBLE' | 'STUDIO';
-export type PropertyType = 'APARTMENT' | 'HOUSE' | 'CONDO' | 'TOWNHOUSE' | 'COMMERCIAL';
-export type GenderPreference = 'MALE' | 'FEMALE' | 'ANY';
-export type RoomStatus = 'AVAILABLE' | 'RENTED' | 'HIDDEN';
+// export type RoomType = 'SINGLE' | 'DOUBLE' | 'STUDIO';
+// export type PropertyType = 'APARTMENT' | 'HOUSE' | 'CONDO' | 'TOWNHOUSE' | 'COMMERCIAL';
+// export type GenderPreference = 'MALE' | 'FEMALE' | 'ANY';
+// export type RoomStatus = 'AVAILABLE' | 'RENTED' | 'HIDDEN';
 
 // ---------------- Nested Types ----------------
 export interface Address {
