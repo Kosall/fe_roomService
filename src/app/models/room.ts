@@ -2,7 +2,7 @@ import { GenderPreference, PropertyType, RoomStatus, RoomType } from "./enumerat
 
 export interface Room {
      // ---- Identifiers & Ownership ----
-  id?: string;
+  id: string;
   ownerId: string;
 
   // ---- Basic Info ----

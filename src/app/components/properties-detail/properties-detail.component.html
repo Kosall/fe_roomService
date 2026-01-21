@@ -2,17 +2,21 @@
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="row gy-4">
+        @if (loading()) {
+          <div class="text-center py-5">Loading...</div>
+        } @else if (error()) {
+          <div class="alert alert-danger">{{ error() }}</div>
+        } @else if (room()) {
+          <div class="row gy-4">
 
           <div class="col-lg-8">
 
             <!-- Property Gallery -->
-           <app-properties-gallery [room] ="room()!"></app-properties-gallery>
-            
+            <app-properties-gallery [room] ="room()!"></app-properties-gallery>
             <!-- End Property Gallery -->
 
             <!-- Property Description -->
-            <app-properties-description  [room] ="room()!"></app-properties-description>
+            <app-properties-description [room] ="room()!"></app-properties-description>
             <!-- End Property Description -->
 
             <!-- Amenities -->
@@ -34,6 +38,7 @@
           </div>
 
         </div>
+        }
 
       </div>
 

@@ -1,10 +1,7 @@
-import { Component, inject, input, OnInit, signal } from '@angular/core';
-import { Room } from '../../models/room';
-import { RoomService } from '../../services/room.service';
-import { RoomListParams } from '../../models/room-list-params';
+import { Component, input, output } from '@angular/core';
+
 import { PropertyCardComponent } from '../property-card/property-card.component';
-import { takeUntilDestroyed, toObservable } from '@angular/core/rxjs-interop';
-import { switchMap } from 'rxjs';
+
 import { RoomVM } from '../../models/room-vm';
 
 @Component({
@@ -15,5 +12,6 @@ import { RoomVM } from '../../models/room-vm';
 })
 export class PropertiesGridComponent  {
   rooms = input.required<RoomVM[]>(); 
+  favoriteToggle = output<string>();
 
 }
